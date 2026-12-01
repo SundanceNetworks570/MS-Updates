@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-01",
+    "kb": "2026-Dec",
+    "product": "Microsoft Products",
+    "classification": "Update",
+    "details": "2026-Dec Security Updates (CVRF fetch failed)",
+    "known_issues": "CVRF fetch error.",
+    "link": "https://api.msrc.microsoft.com/cvrf/v3.0/cvrf/2026-Dec",
+    "severity": "Update"
+  },
+  {
     "date": "2026-11-10",
     "kb": "KB5072940",
     "product": "Microsoft Products",
