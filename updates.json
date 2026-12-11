@@ -461,16 +461,6 @@
   },
   {
     "date": "2026-12-08",
-    "kb": "KB5137286",
-    "product": "Microsoft Products",
-    "classification": "Security Update (Patch Tuesday)",
-    "details": "December 2026 Security Updates (KB extracted from JSON scan)",
-    "known_issues": "See Microsoft release notes / CVRF for details.",
-    "link": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5137286",
-    "severity": "Security"
-  },
-  {
-    "date": "2026-12-08",
     "kb": "KB5137287",
     "product": "Microsoft Products",
     "classification": "Security Update (Patch Tuesday)",
@@ -567,6 +557,76 @@
     "details": "December 2026 Security Updates (KB extracted from JSON scan)",
     "known_issues": "See Microsoft release notes / CVRF for details.",
     "link": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5141821",
+    "severity": "Security"
+  },
+  {
+    "date": "2026-12-08",
+    "kb": "KB5143578",
+    "product": "Microsoft Products",
+    "classification": "Security Update (Patch Tuesday)",
+    "details": "December 2026 Security Updates (KB extracted from JSON scan)",
+    "known_issues": "See Microsoft release notes / CVRF for details.",
+    "link": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5143578",
+    "severity": "Security"
+  },
+  {
+    "date": "2026-12-08",
+    "kb": "KB5143579",
+    "product": "Microsoft Products",
+    "classification": "Security Update (Patch Tuesday)",
+    "details": "December 2026 Security Updates (KB extracted from JSON scan)",
+    "known_issues": "See Microsoft release notes / CVRF for details.",
+    "link": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5143579",
+    "severity": "Security"
+  },
+  {
+    "date": "2026-12-08",
+    "kb": "KB5143580",
+    "product": "Microsoft Products",
+    "classification": "Security Update (Patch Tuesday)",
+    "details": "December 2026 Security Updates (KB extracted from JSON scan)",
+    "known_issues": "See Microsoft release notes / CVRF for details.",
+    "link": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5143580",
+    "severity": "Security"
+  },
+  {
+    "date": "2026-12-08",
+    "kb": "KB5143581",
+    "product": "Microsoft Products",
+    "classification": "Security Update (Patch Tuesday)",
+    "details": "December 2026 Security Updates (KB extracted from JSON scan)",
+    "known_issues": "See Microsoft release notes / CVRF for details.",
+    "link": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5143581",
+    "severity": "Security"
+  },
+  {
+    "date": "2026-12-08",
+    "kb": "KB5143582",
+    "product": "Microsoft Products",
+    "classification": "Security Update (Patch Tuesday)",
+    "details": "December 2026 Security Updates (KB extracted from JSON scan)",
+    "known_issues": "See Microsoft release notes / CVRF for details.",
+    "link": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5143582",
+    "severity": "Security"
+  },
+  {
+    "date": "2026-12-08",
+    "kb": "KB5143583",
+    "product": "Microsoft Products",
+    "classification": "Security Update (Patch Tuesday)",
+    "details": "December 2026 Security Updates (KB extracted from JSON scan)",
+    "known_issues": "See Microsoft release notes / CVRF for details.",
+    "link": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5143583",
+    "severity": "Security"
+  },
+  {
+    "date": "2026-12-08",
+    "kb": "KB5143584",
+    "product": "Microsoft Products",
+    "classification": "Security Update (Patch Tuesday)",
+    "details": "December 2026 Security Updates (KB extracted from JSON scan)",
+    "known_issues": "See Microsoft release notes / CVRF for details.",
+    "link": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5143584",
     "severity": "Security"
   },
   {
